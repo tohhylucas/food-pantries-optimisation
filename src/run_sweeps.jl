@@ -17,6 +17,7 @@
 #   k_grid    K in {0,2,...,20} x delta in {1000,500,250}
 #   capacity  capacity in {600,900,1200} (existing and new alike) x K in {0,2,...,20}, delta 500
 #   gamma     gamma in {0,20,...,660} at the baseline (price of robustness). Not in the default set.
+#   q         q in {0,100,...,2000} and {2500,3000,...,5000} at the baseline. Not in the default set.
 
 include(joinpath(@__DIR__, "robust_model.jl"))
 
@@ -26,10 +27,13 @@ const BASE = Params(delta = 500, K = 10, J_MAX = 2, N_NEW = 2, c_exist = 900.0, 
 const DELTAS = [1000, 500, 250]
 const KS = 0:2:20
 const GAMMAS = 0:20:660
+const QS = sort(union(0:100:2000, 0:500:5000))
 
 with(p::Params; kw...) = Params(; (f => getfield(p, f) for f in fieldnames(Params))..., kw...)
 capstr(x) = x === nothing ? "none" : string(x)
-run_key(p::Params) = "d$(p.delta)_K$(p.K)_J$(capstr(p.J_MAX))_N$(capstr(p.N_NEW))_c$(Int(p.c_exist))-$(Int(p.c_new))_g$(p.gamma)"
+# q is only in the key when it differs from 5000, so keys of earlier runs stay valid
+run_key(p::Params) = "d$(p.delta)_K$(p.K)_J$(capstr(p.J_MAX))_N$(capstr(p.N_NEW))_c$(Int(p.c_exist))-$(Int(p.c_new))_g$(p.gamma)" *
+                     (p.q == 5000 ? "" : "_q$(Int(p.q))")
 
 "Effective new-pantry cap: N_NEW above J_MAX never binds, so map it to J_MAX."
 canonical(p::Params) = (p.J_MAX !== nothing && p.N_NEW !== nothing && p.N_NEW > p.J_MAX) ?
@@ -44,8 +48,10 @@ function sweep_runs(name)
         return [with(BASE; c_exist = c, c_new = c, K = k) for c in (600.0, 900.0, 1200.0) for k in KS]
     elseif name == "gamma"
         return [with(BASE; gamma = Float64(g)) for g in GAMMAS]
+    elseif name == "q"
+        return [with(BASE; q = Float64(q)) for q in QS]
     end
-    error("unknown sweep '$name' (n_new, k_grid, capacity, gamma)")
+    error("unknown sweep '$name' (n_new, k_grid, capacity, gamma, q)")
 end
 
 function append_csv(path, df)
@@ -66,7 +72,7 @@ function main(args)
 
     runs = unique(run_key, canonical.(vcat(sweep_runs.(names)...)))
     filter!(p -> p.delta in deltas, runs)
-    sort!(runs; by = p -> (-p.delta, p.c_exist, p.K, capstr(p.J_MAX), capstr(p.N_NEW), p.gamma))
+    sort!(runs; by = p -> (-p.delta, p.c_exist, p.K, capstr(p.J_MAX), capstr(p.N_NEW), p.gamma, p.q))
 
     mkpath(OUT_DIR)
     runs_csv = joinpath(OUT_DIR, "runs_$tag.csv")

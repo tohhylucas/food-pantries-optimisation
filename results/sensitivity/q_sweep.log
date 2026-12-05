@@ -1,0 +1,115 @@
+11 runs in q; 1 already done; 10 to solve
+[1/10] d500_K10_J2_N2_c900-900_g26.0_q0
+Set parameter Username
+Set parameter LicenseID to value 2857506
+Academic license - for non-commercial use only - expires 2027-08-26
+  round 1: scenarios 1  master 0.000000e+00 (bound 0.000000e+00, OPTIMAL, 0s)  adversary 0.000000e+00
+  -> worst 0.0000e+00, served (worst) 0, 0 sites changed vs nominal, 2s
+[2/10] d500_K10_J2_N2_c900-900_g26.0_q500
+  round 1: scenarios 1  master 7.953571e+07 (bound 7.950118e+07, OPTIMAL, 1s)  adversary 8.791435e+07
+  round 2: scenarios 2  master 8.791435e+07 (bound 8.777248e+07, OPTIMAL, 2s)  adversary 8.791435e+07
+  -> worst 8.7914e+07, served (worst) 93241, 0 sites changed vs nominal, 5s
+[3/10] d500_K10_J2_N2_c900-900_g26.0_q1000
+  round 1: scenarios 1  master 1.346753e+08 (bound 1.346561e+08, OPTIMAL, 1s)  adversary 1.517833e+08
+  round 2: scenarios 2  master 1.517833e+08 (bound 1.510453e+08, OPTIMAL, 4s)  adversary 1.517833e+08
+  -> worst 1.5178e+08, served (worst) 103926, 0 sites changed vs nominal, 7s
+[4/10] d500_K10_J2_N2_c900-900_g26.0_q1500
+  round 1: scenarios 1  master 1.883790e+08 (bound 1.877895e+08, OPTIMAL, 3s)  adversary 2.137422e+08
+  round 2: scenarios 2  master 2.137422e+08 (bound 2.128510e+08, OPTIMAL, 7s)  adversary 2.137422e+08
+  -> worst 2.1374e+08, served (worst) 105202, 0 sites changed vs nominal, 12s
+[5/10] d500_K10_J2_N2_c900-900_g26.0_q2000
+  round 1: scenarios 1  master 2.414393e+08 (bound 2.405905e+08, OPTIMAL, 4s)  adversary 2.753779e+08
+  round 2: scenarios 2  master 2.753779e+08 (bound 2.740922e+08, OPTIMAL, 9s)  adversary 2.753779e+08
+  -> worst 2.7538e+08, served (worst) 105300, 0 sites changed vs nominal, 15s
+[6/10] d500_K10_J2_N2_c900-900_g26.0_q2500
+  round 1: scenarios 1  master 2.944942e+08 (bound 2.933860e+08, OPTIMAL, 6s)  adversary 3.370167e+08
+  round 2: scenarios 2  master 3.370167e+08 (bound 3.356268e+08, OPTIMAL, 13s)  adversary 3.370167e+08
+  -> worst 3.3702e+08, served (worst) 105300, 0 sites changed vs nominal, 20s
+[7/10] d500_K10_J2_N2_c900-900_g26.0_q3000
+  round 1: scenarios 1  master 3.475490e+08 (bound 3.461815e+08, OPTIMAL, 7s)  adversary 3.986568e+08
+  round 2: scenarios 2  master 3.986568e+08 (bound 3.967210e+08, OPTIMAL, 18s)  adversary 3.986568e+08
+  -> worst 3.9866e+08, served (worst) 105300, 0 sites changed vs nominal, 28s
+[8/10] d500_K10_J2_N2_c900-900_g26.0_q3500
+  round 1: scenarios 1  master 4.006039e+08 (bound 3.989770e+08, OPTIMAL, 8s)  adversary 4.602969e+08
+  round 2: scenarios 2  master 4.602969e+08 (bound 4.584341e+08, OPTIMAL, 19s)  adversary 4.602969e+08
+  -> worst 4.6030e+08, served (worst) 105300, 0 sites changed vs nominal, 28s
+[9/10] d500_K10_J2_N2_c900-900_g26.0_q4000
+  round 1: scenarios 1  master 4.536587e+08 (bound 4.517725e+08, OPTIMAL, 9s)  adversary 5.219371e+08
+  round 2: scenarios 2  master 5.219371e+08 (bound 5.194023e+08, OPTIMAL, 21s)  adversary 5.219371e+08
+  -> worst 5.2194e+08, served (worst) 105300, 0 sites changed vs nominal, 33s
+[10/10] d500_K10_J2_N2_c900-900_g26.0_q4500
+  round 1: scenarios 1  master 5.067136e+08 (bound 5.045680e+08, OPTIMAL, 9s)  adversary 5.835772e+08
+  round 2: scenarios 2  master 5.835772e+08 (bound 5.809234e+08, OPTIMAL, 20s)  adversary 5.835772e+08
+  -> worst 5.8358e+08, served (worst) 105300, 0 sites changed vs nominal, 32s
+23 runs in q; 11 already done; 12 to solve
+[1/12] d500_K10_J2_N2_c900-900_g26.0_q100
+Set parameter Username
+Set parameter LicenseID to value 2857506
+Academic license - for non-commercial use only - expires 2027-08-26
+  round 1: scenarios 1  master 2.076590e+07 (bound 2.067619e+07, OPTIMAL, 0s)  adversary 2.251240e+07
+  round 2: scenarios 2  master 2.251240e+07 (bound 2.240015e+07, OPTIMAL, 1s)  adversary 2.251240e+07
+  -> worst 2.2512e+07, served (worst) 11869, 0 sites changed vs nominal, 4s
+[2/12] d500_K10_J2_N2_c900-900_g26.0_q200
+  round 1: scenarios 1  master 3.883953e+07 (bound 3.883953e+07, OPTIMAL, 0s)  adversary 4.215445e+07
+  round 2: scenarios 2  master 4.215390e+07 (bound 4.210508e+07, OPTIMAL, 2s)  adversary 4.215496e+07
+  -> worst 4.2155e+07, served (worst) 47422, 1 sites changed vs nominal, 4s
+[3/12] d500_K10_J2_N2_c900-900_g26.0_q300
+  round 1: scenarios 1  master 5.406257e+07 (bound 5.406249e+07, OPTIMAL, 0s)  adversary 5.902964e+07
+  round 2: scenarios 2  master 5.902964e+07 (bound 5.896775e+07, OPTIMAL, 2s)  adversary 5.902964e+07
+  -> worst 5.9030e+07, served (worst) 71673, 0 sites changed vs nominal, 4s
+[4/12] d500_K10_J2_N2_c900-900_g26.0_q400
+  round 1: scenarios 1  master 6.736341e+07 (bound 6.732370e+07, OPTIMAL, 1s)  adversary 7.401643e+07
+  round 2: scenarios 2  master 7.401643e+07 (bound 7.387268e+07, OPTIMAL, 2s)  adversary 7.401643e+07
+  -> worst 7.4016e+07, served (worst) 85105, 0 sites changed vs nominal, 5s
+[5/12] d500_K10_J2_N2_c900-900_g26.0_q600
+  round 1: scenarios 1  master 9.122523e+07 (bound 9.102006e+07, OPTIMAL, 1s)  adversary 1.011793e+08
+  round 2: scenarios 2  master 1.011793e+08 (bound 1.010833e+08, OPTIMAL, 3s)  adversary 1.011793e+08
+  -> worst 1.0118e+08, served (worst) 98184, 0 sites changed vs nominal, 7s
+[6/12] d500_K10_J2_N2_c900-900_g26.0_q700
+  round 1: scenarios 1  master 1.021827e+08 (bound 1.021705e+08, OPTIMAL, 1s)  adversary 1.140765e+08
+  round 2: scenarios 2  master 1.140765e+08 (bound 1.139810e+08, OPTIMAL, 5s)  adversary 1.140765e+08
+  -> worst 1.1408e+08, served (worst) 100710, 0 sites changed vs nominal, 8s
+[7/12] d500_K10_J2_N2_c900-900_g26.0_q800
+  round 1: scenarios 1  master 1.131715e+08 (bound 1.131246e+08, OPTIMAL, 1s)  adversary 1.267741e+08
+  round 2: scenarios 2  master 1.267741e+08 (bound 1.266781e+08, OPTIMAL, 8s)  adversary 1.267741e+08
+  -> worst 1.2677e+08, served (worst) 102367, 0 sites changed vs nominal, 12s
+[8/12] d500_K10_J2_N2_c900-900_g26.0_q900
+  round 1: scenarios 1  master 1.239653e+08 (bound 1.239349e+08, OPTIMAL, 1s)  adversary 1.393302e+08
+  round 2: scenarios 2  master 1.393302e+08 (bound 1.387824e+08, OPTIMAL, 4s)  adversary 1.393302e+08
+  -> worst 1.3933e+08, served (worst) 103372, 0 sites changed vs nominal, 7s
+[9/12] d500_K10_J2_N2_c900-900_g26.0_q1100
+  round 1: scenarios 1  master 1.453901e+08 (bound 1.453320e+08, OPTIMAL, 2s)  adversary 1.642882e+08
+  round 2: scenarios 2  master 1.642882e+08 (bound 1.634763e+08, OPTIMAL, 4s)  adversary 1.642882e+08
+  -> worst 1.6429e+08, served (worst) 104231, 0 sites changed vs nominal, 8s
+[10/12] d500_K10_J2_N2_c900-900_g26.0_q1200
+  round 1: scenarios 1  master 1.564171e+08 (bound 1.559833e+08, OPTIMAL, 2s)  adversary 1.766380e+08
+  round 2: scenarios 2  master 1.766380e+08 (bound 1.757554e+08, OPTIMAL, 6s)  adversary 1.766380e+08
+  -> worst 1.7664e+08, served (worst) 104522, 0 sites changed vs nominal, 10s
+[11/12] d500_K10_J2_N2_c900-900_g26.0_q1300
+  round 1: scenarios 1  master 1.670944e+08 (bound 1.666086e+08, OPTIMAL, 2s)  adversary 1.890267e+08
+  round 2: scenarios 2  master 1.890267e+08 (bound 1.883333e+08, OPTIMAL, 7s)  adversary 1.890267e+08
+  -> worst 1.8903e+08, served (worst) 104901, 0 sites changed vs nominal, 11s
+[12/12] d500_K10_J2_N2_c900-900_g26.0_q1400
+  round 1: scenarios 1  master 1.777458e+08 (bound 1.772082e+08, OPTIMAL, 2s)  adversary 2.013968e+08
+  round 2: scenarios 2  master 2.013968e+08 (bound 2.005427e+08, OPTIMAL, 7s)  adversary 2.013968e+08
+  -> worst 2.0140e+08, served (worst) 105003, 0 sites changed vs nominal, 12s
+27 runs in q; 23 already done; 4 to solve
+[1/4] d500_K10_J2_N2_c900-900_g26.0_q1600
+Set parameter Username
+Set parameter LicenseID to value 2857506
+Academic license - for non-commercial use only - expires 2027-08-26
+  round 1: scenarios 1  master 1.989955e+08 (bound 1.983541e+08, OPTIMAL, 3s)  adversary 2.260726e+08
+  round 2: scenarios 2  master 2.260726e+08 (bound 2.251224e+08, OPTIMAL, 8s)  adversary 2.260726e+08
+  -> worst 2.2607e+08, served (worst) 105300, 0 sites changed vs nominal, 14s
+[2/4] d500_K10_J2_N2_c900-900_g26.0_q1700
+  round 1: scenarios 1  master 2.096064e+08 (bound 2.089132e+08, OPTIMAL, 4s)  adversary 2.383989e+08
+  round 2: scenarios 2  master 2.383989e+08 (bound 2.373202e+08, OPTIMAL, 8s)  adversary 2.383989e+08
+  -> worst 2.3840e+08, served (worst) 105300, 0 sites changed vs nominal, 14s
+[3/4] d500_K10_J2_N2_c900-900_g26.0_q1800
+  round 1: scenarios 1  master 2.202174e+08 (bound 2.194723e+08, OPTIMAL, 5s)  adversary 2.507252e+08
+  round 2: scenarios 2  master 2.507252e+08 (bound 2.497012e+08, OPTIMAL, 8s)  adversary 2.507252e+08
+  -> worst 2.5073e+08, served (worst) 105300, 0 sites changed vs nominal, 15s
+[4/4] d500_K10_J2_N2_c900-900_g26.0_q1900
+  round 1: scenarios 1  master 2.308284e+08 (bound 2.300314e+08, OPTIMAL, 3s)  adversary 2.630516e+08
+  round 2: scenarios 2  master 2.630516e+08 (bound 2.620253e+08, OPTIMAL, 9s)  adversary 2.630516e+08
+  -> worst 2.6305e+08, served (worst) 105300, 0 sites changed vs nominal, 15s

@@ -1,0 +1,9 @@
+11 runs in k_grid; 0 already done; 11 to solve
+[1/11] d100_K0_J2_N2_c900-900_g26.0
+Set parameter Username
+Set parameter LicenseID to value 2857506
+Academic license - for non-commercial use only - expires 2027-08-26
+  round 1: scenarios 1  master 6.012252e+08 (bound 6.012252e+08, OPTIMAL, 10s)  adversary 6.892528e+08
+  round 2: scenarios 2  master 6.892528e+08 (bound 6.862189e+08, OPTIMAL, 32s)  adversary 6.892528e+08
+  -> worst 6.8925e+08, served (worst) 96300, 0 sites changed vs nominal, 125s
+[2/11] d100_K2_J2_N2_c900-900_g26.0
